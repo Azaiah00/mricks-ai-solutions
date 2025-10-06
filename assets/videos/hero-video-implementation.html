@@ -1,0 +1,83 @@
+<!-- ============================================================
+     HERO VIDEO IMPLEMENTATION GUIDE
+     Copy this code to replace the hero section in index.html
+     ============================================================ -->
+
+<!-- Replace the existing hero section with this enhanced version -->
+<section class="hero-bg text-white text-center py-20 md:py-32 relative overflow-hidden">
+    
+    <!-- Background Video Layer -->
+    <!-- This video will play automatically in the background -->
+    <video 
+        autoplay 
+        muted 
+        loop 
+        playsinline 
+        class="absolute inset-0 w-full h-full object-cover opacity-30 z-0"
+        poster="assets/images/hero-background.jpg">
+        <!-- MP4 format for broad compatibility -->
+        <source src="assets/videos/hero-video.mp4" type="video/mp4">
+        <!-- WebM format for better compression (optional) -->
+        <source src="assets/videos/hero-video.webm" type="video/webm">
+        <!-- Fallback message for browsers that don't support video -->
+        Your browser does not support the video tag.
+    </video>
+    
+    <!-- Dark overlay for better text readability -->
+    <div class="absolute inset-0 bg-black opacity-40 z-0"></div>
+    
+    <!-- Hero Content (positioned above video) -->
+    <div class="container mx-auto px-6 relative z-10">
+        <h1 class="text-4xl md:text-6xl font-black mb-4 leading-tight animate-fade-in-down">
+            Transform Your Automotive Photography with AI
+        </h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-300 animate-fade-in-up">
+            Stop losing sales to poor photos. Our AI transforms ordinary dealership shots into stunning, professional-grade visuals that sell cars faster and build customer trust.
+        </p>
+        <div class="space-y-4 sm:space-y-0 sm:space-x-6 animate-fade-in-up">
+            <a href="#transformation" class="inline-block bg-[#4169E1] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105" aria-label="See Before and After Transformation Examples">
+                See the Transformation
+            </a>
+            <a href="#benefits" class="inline-block bg-transparent border-2 border-[#4169E1] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#4169E1] hover:text-white transition-all duration-300 transform hover:scale-105" aria-label="View Results and Statistics">
+                View Results
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     VIDEO SPECIFICATIONS FOR BEST RESULTS:
+     ============================================================
+     
+     Format: MP4 (H.264 codec)
+     Resolution: 1920x1080px (Full HD) or 1280x720px (HD)
+     Duration: 10-30 seconds (will loop automatically)
+     File Size: Under 5MB (optimize for web)
+     Frame Rate: 30fps
+     Audio: None (muted for autoplay)
+     Aspect Ratio: 16:9
+     
+     OPTIMIZATION TIPS:
+     - Use Adobe Media Encoder, Handbrake, or FFmpeg to compress
+     - Remove audio track to reduce file size
+     - Consider creating a WebM version for better compression
+     - Use a poster image (first frame) as fallback
+     
+     ============================================================ -->
+
+<!-- Additional CSS to add to styles.css (if needed) -->
+<style>
+    /* Ensure video covers entire section properly */
+    .hero-bg video {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+    }
+    
+    /* Prevent video from affecting layout on mobile */
+    @media (max-width: 768px) {
+        .hero-bg video {
+            opacity: 0.2; /* Slightly less visible on mobile */
+        }
+    }
+</style>

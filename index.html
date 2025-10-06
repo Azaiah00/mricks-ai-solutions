@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>MRicks AI Solutions | Transform Your Automotive Photography with AI</title>
+    <meta name="description" content="Stop losing sales to poor photos. MRicks AI Solutions transforms ordinary dealership shots into stunning, professional-grade visuals that sell cars faster and build customer trust.">
+    <meta name="keywords" content="AI automotive photography, dealership photo enhancement, virtual car staging, professional vehicle photos, sell cars faster, AI photo editing for cars, automotive marketing, car dealership photography, automotive AI solutions">
+    
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MRicks AI Solutions | Transform Your Automotive Photography with AI">
+    <meta property="og:description" content="Transform ordinary dealership photos into stunning, professional-grade visuals that sell cars 35% faster.">
+    <meta property="og:url" content="https://mricksaisolutions.com">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MRicks AI Solutions | Transform Your Automotive Photography">
+    <meta name="twitter:description" content="AI-powered automotive photography that drives sales and builds customer trust.">
+    
+    <!-- Schema.org JSON-LD Structured Data for LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "MRicks AI Solutions",
+      "description": "AI-powered automotive photography enhancement service that transforms dealership photos into professional-grade visuals",
+      "url": "https://mricksaisolutions.com",
+      "telephone": "+1-804-839-5404",
+      "priceRange": "$149 - $999",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "serviceType": [
+        "AI Automotive Photography",
+        "Dealership Photo Enhancement",
+        "Virtual Car Staging",
+        "Professional Vehicle Photography",
+        "Automotive Marketing Solutions"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Package",
+          "description": "Perfect for boutique dealers - Up to 10 vehicles with 3 premium backgrounds",
+          "price": "149",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Professional Package",
+          "description": "For serious dealerships - Up to 25 vehicles with custom branding",
+          "price": "499",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Enterprise Package",
+          "description": "For large inventories - Unlimited vehicles with dedicated support",
+          "price": "999",
+          "priceCurrency": "USD"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI Photography Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Photo Enhancement",
+              "description": "Transform standard dealership photos into professional showroom-quality images"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Virtual Car Staging",
+              "description": "Place vehicles in stunning branded showroom environments"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Branding Integration",
+              "description": "Incorporate dealership branding into enhanced vehicle photography"
+            }
+          }
+        ]
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "127"
+      }
+    }
+    </script>
+    
+    <!-- Preconnect to External Resources for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- External Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+
+    <!-- Navigation Header - Sticky with Professional Styling -->
+    <header class="bg-[#1a1a1a] text-white sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo / Brand Name -->
+            <a href="#" class="text-2xl font-bold tracking-tight" aria-label="MRicks AI Solutions Home">MRicks AI Solutions</a>
+            
+            <!-- Desktop Navigation Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#transformation" class="hover:text-[#4169E1] transition-colors duration-300" aria-label="View Before and After Transformation Examples">Transformation</a>
+                <a href="#benefits" class="hover:text-[#4169E1] transition-colors duration-300" aria-label="Explore Benefits and Statistics">Benefits</a>
+                <a href="#process" class="hover:text-[#4169E1] transition-colors duration-300" aria-label="Learn About Our Simple Process">Process</a>
+                <a href="#pricing" class="hover:text-[#4169E1] transition-colors duration-300" aria-label="View Pricing Plans and Packages">Pricing</a>
+            </div>
+            
+            <!-- Desktop CTA Button -->
+            <a href="#contact" class="hidden md:inline-block bg-[#4169E1] text-[#1a1a1a] font-bold py-2 px-6 rounded-lg hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105" aria-label="Get Your Free Demo Transformation">
+                Get Free Demo
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none" aria-label="Toggle Mobile Navigation Menu" aria-expanded="false">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        
+        <!-- Mobile Navigation Menu (Hidden by Default) -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
+            <a href="#transformation" class="block hover:text-[#4169E1] transition-colors duration-300" aria-label="View Transformation Examples">Transformation</a>
+            <a href="#benefits" class="block hover:text-[#4169E1] transition-colors duration-300" aria-label="Explore Benefits">Benefits</a>
+            <a href="#process" class="block hover:text-[#4169E1] transition-colors duration-300" aria-label="Learn Our Process">Process</a>
+            <a href="#pricing" class="block hover:text-[#4169E1] transition-colors duration-300" aria-label="View Pricing">Pricing</a>
+            <a href="#contact" class="block mt-2 bg-[#4169E1] text-[#1a1a1a] font-bold py-2 px-4 rounded-lg text-center hover:bg-opacity-90 transition-all duration-300" aria-label="Get Free Demo">Get Free Demo</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section - Main Value Proposition -->
+        <section class="hero-bg text-white text-center py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-6xl font-black mb-4 leading-tight animate-fade-in-down">Transform Your Automotive Photography with AI</h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-300 animate-fade-in-up">Stop losing sales to poor photos. Our AI transforms ordinary dealership shots into stunning, professional-grade visuals that sell cars faster and build customer trust.</p>
+                <div class="space-y-4 sm:space-y-0 sm:space-x-6 animate-fade-in-up">
+                    <a href="#transformation" class="inline-block bg-[#4169E1] text-[#1a1a1a] font-bold py-3 px-8 rounded-lg text-lg hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105" aria-label="See Before and After Transformation Examples">See the Transformation</a>
+                    <a href="#benefits" class="inline-block bg-transparent border-2 border-[#4169E1] text-[#4169E1] font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#4169E1] hover:text-[#1a1a1a] transition-all duration-300 transform hover:scale-105" aria-label="View Results and Statistics">View Results</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transformation Section - Interactive Before/After Slider -->
+        <section id="transformation" class="py-20 md:py-28">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">From <span class="text-[#4169E1]">Ordinary</span> to <span class="text-[#4169E1]">Extraordinary</span></h2>
+                <p class="max-w-3xl mx-auto mb-12 text-gray-600">Drag the slider to see how our AI instantly transforms a standard dealership photo into a compelling, showroom-quality image. No reshoots. No delays. Just results.</p>
+                
+                <!-- Interactive Image Comparison Slider -->
+                <div class="slider-container">
+                    <!-- After Image (Background Layer) -->
+                    <img id="after-image" 
+                         src="https://storage.googleapis.com/gemini-prod-us-west1-assets/e22c918b82093551_i_2.jpeg" 
+                         alt="Professional AI-enhanced automotive photography showing luxury vehicle in premium showroom staging with perfect lighting and branded environment" 
+                         class="slider-image">
+                    
+                    <!-- Before Image Container (Overlay Layer with Adjustable Width) -->
+                    <div id="before-image-container">
+                        <img id="before-image" 
+                             src="https://storage.googleapis.com/gemini-prod-us-west1-assets/e22c918b82093551_i_1.jpeg" 
+                             alt="Original dealership exterior photo showing vehicle in standard outdoor parking lot setting before AI enhancement" 
+                             class="slider-image" 
+                             style="max-width: 800px;">
+                    </div>
+                    
+                    <!-- Draggable Slider Handle -->
+                    <div id="slider-handle"></div>
+                </div>
+                
+                <!-- Before/After Labels -->
+                <div class="flex justify-between items-center max-w-3xl mx-auto mt-4 text-lg font-semibold">
+                    <span class="bg-gray-800 text-white py-1 px-3 rounded-md">BEFORE: Dealership Lot</span>
+                    <span class="bg-[#4169E1] text-black py-1 px-3 rounded-md">AFTER: AI Showroom Stage</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section - Data-Driven Results with Charts -->
+        <section id="benefits" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">The Real Cost of Old-School Photography</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">Traditional photography is expensive, time-consuming, and inconsistent. Our AI solution delivers superior results at a fraction of the cost, giving you an undeniable edge.</p>
+                </div>
+                
+                <!-- Statistics Grid with Interactive Charts -->
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <!-- Stat Card 1: Faster Sales -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md transition-transform duration-300 stat-card">
+                        <div class="chart-container mx-auto mb-4">
+                            <canvas id="salesChart" role="img" aria-label="Bar chart showing 35% faster vehicle sales with AI-enhanced photography"></canvas>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">35% Faster Sales</h3>
+                        <p class="text-gray-600">Dealerships using our AI-enhanced photos sell vehicles 35% faster than those with standard photography.</p>
+                    </div>
+                    
+                    <!-- Stat Card 2: More Inquiries -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md transition-transform duration-300 stat-card">
+                        <div class="chart-container mx-auto mb-4">
+                            <canvas id="inquiriesChart" role="img" aria-label="Bar chart showing 89% increase in customer inquiries with professional AI photography"></canvas>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">89% More Inquiries</h3>
+                        <p class="text-gray-600">Professional-quality images generate 89% more customer inquiries and showroom visits.</p>
+                    </div>
+                    
+                    <!-- Stat Card 3: Customer Trust -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md transition-transform duration-300 stat-card">
+                        <div class="chart-container mx-auto mb-4">
+                            <canvas id="trustChart" role="img" aria-label="Doughnut chart showing 94% of customers trust dealerships more with high-quality photos"></canvas>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">94% Customer Trust</h3>
+                        <p class="text-gray-600">94% of buyers say high-quality photos significantly increase their trust in the dealership.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section - Simple 3-Step Workflow -->
+        <section id="process" class="py-20 md:py-28">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">Our Simple 3-Step Process</h2>
+                <div class="grid md:grid-cols-3 gap-12 relative">
+                    <!-- Connecting Line Between Steps (Desktop Only) -->
+                    <div class="absolute top-1/2 left-0 w-full h-1 bg-gray-200 hidden md:block" style="transform: translateY(-50%); z-index: -1;"></div>
+                    
+                    <!-- Step 1: Upload Photos -->
+                    <div class="relative flex flex-col items-center">
+                        <div class="w-24 h-24 bg-[#1a1a1a] text-[#4169E1] rounded-full flex items-center justify-center text-4xl font-bold mb-4 border-4 border-white shadow-lg" aria-label="Step 1">1</div>
+                        <h3 class="text-xl font-bold mb-2">Upload Photos</h3>
+                        <p class="text-gray-600">Send us your existing inventory photos. Any quality, any background, any lighting conditions work.</p>
+                    </div>
+                    
+                    <!-- Step 2: AI Enhancement -->
+                    <div class="relative flex flex-col items-center">
+                        <div class="w-24 h-24 bg-[#1a1a1a] text-[#4169E1] rounded-full flex items-center justify-center text-4xl font-bold mb-4 border-4 border-white shadow-lg" aria-label="Step 2">2</div>
+                        <h3 class="text-xl font-bold mb-2">AI Enhancement</h3>
+                        <p class="text-gray-600">Our advanced AI analyzes each vehicle and creates stunning, branded showroom environments.</p>
+                    </div>
+                    
+                    <!-- Step 3: Get Results -->
+                    <div class="relative flex flex-col items-center">
+                        <div class="w-24 h-24 bg-[#1a1a1a] text-[#4169E1] rounded-full flex items-center justify-center text-4xl font-bold mb-4 border-4 border-white shadow-lg" aria-label="Step 3">3</div>
+                        <h3 class="text-xl font-bold mb-2">Get Results</h3>
+                        <p class="text-gray-600">Receive professional-grade images ready for your website, social media, and marketing materials.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section - Three-Tier Package Options -->
+        <section id="pricing" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Choose Your Solution</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">Transparent pricing designed for dealerships of every size. No hidden fees. No long-term contracts. Just exceptional results that drive sales.</p>
+                </div>
+                
+                <!-- Pricing Cards Grid -->
+                <div class="grid lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    
+                    <!-- Starter Package -->
+                    <div class="border rounded-lg p-8 flex flex-col bg-gray-50 shadow-md">
+                        <h3 class="text-2xl font-bold text-center mb-2">🚗 Starter</h3>
+                        <p class="text-gray-600 text-center mb-6">Perfect for boutique dealers</p>
+                        <p class="text-5xl font-black text-center mb-6">$149<span class="text-lg font-semibold">/package</span></p>
+                        <ul class="space-y-4 text-gray-700 mb-8 flex-grow">
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Up to 10 vehicles</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> 3 premium backgrounds per vehicle</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> High-resolution outputs (4K)</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> 1 Animated Marketing Video</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> 48-hour delivery</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Email support</li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-gray-800 text-white font-bold py-3 px-6 rounded-lg hover:bg-gray-700 transition-all duration-300" aria-label="Get Started with Starter Package">Get Started</a>
+                    </div>
+                    
+                    <!-- Professional Package (Most Popular) -->
+                    <div class="border-2 border-[#4169E1] rounded-lg p-8 flex flex-col bg-white shadow-xl relative transform scale-105">
+                        <span class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 bg-[#4169E1] text-[#1a1a1a] px-4 py-1 text-sm font-bold rounded-full">Most Popular</span>
+                        <h3 class="text-2xl font-bold text-center mb-2">🚀 Professional</h3>
+                        <p class="text-gray-600 text-center mb-6">For serious dealerships</p>
+                        <p class="text-5xl font-black text-center mb-6">$499<span class="text-lg font-semibold">/package</span></p>
+                        <ul class="space-y-4 text-gray-700 mb-8 flex-grow">
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Up to 25 vehicles</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> All Starter features included</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Custom branding integration</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Priority processing queue</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> 24-hour delivery</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Phone & email support</li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-[#4169E1] text-[#1a1a1a] font-bold py-3 px-6 rounded-lg hover:bg-opacity-90 transition-all duration-300" aria-label="Choose Professional Package">Choose Professional</a>
+                    </div>
+                    
+                    <!-- Enterprise Package -->
+                    <div class="border rounded-lg p-8 flex flex-col bg-gray-50 shadow-md">
+                        <h3 class="text-2xl font-bold text-center mb-2">🏢 Enterprise</h3>
+                        <p class="text-gray-600 text-center mb-6">For large inventories</p>
+                        <p class="text-5xl font-black text-center mb-6">$999<span class="text-lg font-semibold">/package</span></p>
+                        <ul class="space-y-4 text-gray-700 mb-8 flex-grow">
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Unlimited Vehicles</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> All Professional features</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> 360° virtual showroom views</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> 12-hour rush delivery</li>
+                            <li class="flex items-center"><span class="text-[#1a1a1a] mr-3">✓</span> Dedicated account manager</li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-gray-800 text-white font-bold py-3 px-6 rounded-lg hover:bg-gray-700 transition-all duration-300" aria-label="Go Enterprise with Unlimited Package">Go Enterprise</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/CTA Section - Final Call to Action -->
+        <section id="contact" class="py-20 md:py-28 bg-[#1a1a1a] text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Transform Your Sales?</h2>
+                <p class="max-w-3xl mx-auto mb-8 text-gray-300">Join hundreds of dealerships already using AI to sell cars faster. Get your first transformation free - no commitment required.</p>
+                <a href="#" class="inline-block bg-[#4169E1] text-[#1a1a1a] font-bold py-4 px-10 rounded-lg text-xl hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105" aria-label="Get Your Free Demo Image Transformation">Get My Free Demo Image →</a>
+                <p class="mt-8 text-gray-400">Upload any vehicle photo and we'll transform it within 24 hours!</p>
+                <p class="mt-12 text-lg">Questions? Call us at <a href="tel:804-839-5404" class="font-bold text-[#4169E1] hover:underline" aria-label="Call MRicks AI Solutions at 804-839-5404">(804) 839-5404</a></p>
+                <div class="mt-12 border-t border-gray-700 pt-8">
+                    <p class="text-gray-500">100% Satisfaction Guarantee: Not completely satisfied? We'll refund your money within 30 days, no questions asked.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer - Copyright and Branding -->
+    <footer class="bg-black text-gray-400 py-6">
+        <div class="container mx-auto px-6 text-center text-sm">
+            <p>&copy; 2025 MRICKS AI SOLUTIONS. Transforming Automotive Photography with AI Technology.</p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript for Interactive Functionality -->
+    <script src="script.js"></script>
+</body>
+</html>

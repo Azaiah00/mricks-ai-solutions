@@ -1,0 +1,255 @@
+/* =================================================================
+   MRicks AI Solutions - Custom Stylesheet
+   Professional styling for automotive photography transformation
+   ================================================================= */
+
+/* ========== Global Styles ========== */
+
+/* Smooth font rendering for better readability */
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Set base font family from Google Fonts */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ========== Hero Section Background ========== */
+
+/* Gradient background for hero section with overlay */
+.hero-bg {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle pattern overlay for visual interest */
+.hero-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(65, 105, 225, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(65, 105, 225, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* ========== Animation Keyframes ========== */
+
+/* Fade in from top animation */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fade in from bottom animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply fade-in-down animation */
+.animate-fade-in-down {
+    animation: fadeInDown 1s ease-out;
+}
+
+/* Apply fade-in-up animation with slight delay */
+.animate-fade-in-up {
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+/* ========== Interactive Image Slider Styles ========== */
+
+/* Main container for the before/after image comparison slider */
+.slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    cursor: ew-resize; /* Show horizontal resize cursor for dragging */
+}
+
+/* Base styling for slider images */
+.slider-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    user-select: none; /* Prevent text/image selection while dragging */
+    pointer-events: none; /* Prevent image drag interference */
+}
+
+/* Container for the "before" image with adjustable width */
+#before-image-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%; /* Default to showing half of before image */
+    height: 100%;
+    overflow: hidden;
+    z-index: 2;
+}
+
+/* Ensure before image maintains proper positioning */
+#before-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 800px; /* Match max-width of container */
+    height: auto;
+}
+
+/* Draggable handle/divider for the slider */
+#slider-handle {
+    position: absolute;
+    top: 0;
+    left: 50%; /* Start at center */
+    width: 4px;
+    height: 100%;
+    background-color: #4169E1; /* Brand royal blue color */
+    cursor: ew-resize;
+    z-index: 3;
+    transform: translateX(-50%); /* Center the handle on its position */
+    transition: background-color 0.2s ease; /* Smooth color change on hover */
+}
+
+/* Visual indicator circle on the slider handle */
+#slider-handle::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 48px;
+    height: 48px;
+    background-color: #4169E1;
+    border: 3px solid white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Add directional arrows to the handle circle */
+#slider-handle::after {
+    content: '⟷'; /* Left-right arrow character */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #1a1a1a;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Hover effect for slider handle */
+#slider-handle:hover {
+    background-color: #5B89F0; /* Lighter royal blue on hover */
+}
+
+/* ========== Statistics Cards Hover Effects ========== */
+
+/* Smooth hover animation for benefit statistics cards */
+.stat-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== Chart Container Sizing ========== */
+
+/* Consistent sizing for Chart.js canvas elements */
+.chart-container {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    position: relative;
+}
+
+/* ========== Responsive Design Adjustments ========== */
+
+/* Mobile optimization for smaller screens */
+@media (max-width: 768px) {
+    /* Adjust hero section padding for mobile */
+    .hero-bg {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    
+    /* Reduce heading size on mobile */
+    h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+    
+    /* Smaller slider container on mobile */
+    .slider-container {
+        max-width: 100%;
+        border-radius: 8px;
+    }
+    
+    /* Adjust before image width for mobile */
+    #before-image {
+        width: 100%;
+    }
+    
+    /* Smaller handle on mobile for better touch interaction */
+    #slider-handle::before {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* Smaller arrow on mobile */
+    #slider-handle::after {
+        font-size: 16px;
+    }
+}
+
+/* ========== Utility Classes ========== */
+
+/* Smooth scrolling behavior for anchor links */
+html.scroll-smooth {
+    scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility - visible focus indicator */
+a:focus,
+button:focus {
+    outline: 2px solid #4169E1;
+    outline-offset: 2px;
+}
+
+/* ========== Print Styles ========== */
+
+/* Basic print optimization */
+@media print {
+    /* Hide navigation and interactive elements when printing */
+    header,
+    #mobile-menu-button,
+    .slider-container,
+    footer {
+        display: none;
+    }
+    
+    /* Ensure good contrast for printed text */
+    body {
+        color: #000;
+        background: #fff;
+    }
+}
