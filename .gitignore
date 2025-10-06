@@ -1,0 +1,71 @@
+# MRicks AI Solutions - Git Ignore File
+
+# ========== Operating System Files ==========
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ========== Editor/IDE Files ==========
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ========== Temporary Files ==========
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# ========== Node Modules (if you add npm later) ==========
+node_modules/
+package-lock.json
+yarn.lock
+
+# ========== Build/Distribution Files ==========
+dist/
+build/
+*.min.js
+*.min.css
+
+# ========== Environment Variables ==========
+.env
+.env.local
+.env.production
+
+# ========== Large Media Files (Optional - Uncomment if needed) ==========
+# Uncomment these if you want to exclude large files from Git
+# and host them elsewhere (like Cloudinary, AWS S3, etc.)
+# assets/videos/*.mp4
+# assets/videos/*.webm
+# assets/images/*.psd
+# assets/images/*.ai
+
+# ========== Keep Asset Folders ==========
+# Don't ignore the asset folders themselves
+!assets/
+!assets/images/
+!assets/logos/
+!assets/videos/
+
+# ========== Git Keep Files ==========
+# Keep the .gitkeep files for now
+!.gitkeep
+

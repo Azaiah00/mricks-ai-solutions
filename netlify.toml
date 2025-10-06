@@ -1,0 +1,97 @@
+# Netlify Configuration File for MRicks AI Solutions
+# This file optimizes your deployment and performance on Netlify
+
+[build]
+  # No build command needed for static HTML site
+  publish = "."
+  
+  # Command to run before deploy (optional)
+  # command = "echo 'Deploying MRicks AI Solutions...'"
+
+# ========== Headers for Security and Performance ==========
+[[headers]]
+  # Apply to all pages
+  for = "/*"
+  [headers.values]
+    # Security headers
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    
+    # Performance - Cache control
+    Cache-Control = "public, max-age=3600"
+
+# ========== Static Asset Caching ==========
+[[headers]]
+  # Cache images for 1 year
+  for = "/assets/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  # Cache logos for 1 year
+  for = "/assets/logos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  # Cache videos for 1 year
+  for = "/assets/videos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  # Cache CSS and JS for 1 year with immutable flag
+  for = "*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Content-Type = "text/css; charset=utf-8"
+
+[[headers]]
+  for = "*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Content-Type = "application/javascript; charset=utf-8"
+
+# ========== Redirects ==========
+# Redirect www to non-www (update with your domain)
+# [[redirects]]
+#   from = "https://www.mricksaisolutions.com/*"
+#   to = "https://mricksaisolutions.com/:splat"
+#   status = 301
+#   force = true
+
+# ========== Custom 404 Page (Optional) ==========
+# Uncomment if you create a custom 404.html page
+# [[redirects]]
+#   from = "/*"
+#   to = "/404.html"
+#   status = 404
+
+# ========== Performance Optimizations ==========
+[build.processing]
+  skip_processing = false
+
+[build.processing.css]
+  bundle = true
+  minify = true
+
+[build.processing.js]
+  bundle = true
+  minify = true
+
+[build.processing.html]
+  pretty_urls = true
+
+[build.processing.images]
+  compress = true
+
+# ========== Custom Domain Settings ==========
+# Add your custom domain here once configured
+# [[redirects]]
+#   from = "https://mricks-ai-solutions.netlify.app/*"
+#   to = "https://www.mricksaisolutions.com/:splat"
+#   status = 301
+#   force = true
+
